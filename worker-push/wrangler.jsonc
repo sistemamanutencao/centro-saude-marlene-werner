@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "csmw-manutencao-push",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-21",
+  "vars": {
+    "FIREBASE_PROJECT_ID": "PREENCHER_COM_O_NOVO_PROJECT_ID",
+    "APP_URL": "PREENCHER_COM_A_URL_DE_PUBLICACAO",
+    "ALLOWED_ORIGIN": "PREENCHER_COM_A_ORIGEM_DE_PUBLICACAO"
+  }
+}
